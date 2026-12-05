@@ -36,6 +36,12 @@ beszel.gl1tch.art {
     }
 }
 
+ntfy.gl1tch.art {
+    handle {
+        reverse_proxy localhost:2586
+    }
+}
+
 vault.gl1tch.art {
     tls {
         dns namecheap {

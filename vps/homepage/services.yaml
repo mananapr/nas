@@ -39,6 +39,12 @@
         description: Private repository for scanned docs with OCR and full text search
         siteMonitor: http://nas:8000/
         statusStyle: "dot"
+    - ntfy:
+        icon: ntfy.png
+        href: https://ntfy.gl1tch.art/
+        description: Push notifications over HTTP
+        siteMonitor: https://ntfy.gl1tch.art/v1/health
+        statusStyle: "dot"
 
 - Media:
     - Jellyfin:
